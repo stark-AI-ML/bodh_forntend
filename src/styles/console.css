@@ -114,6 +114,11 @@
   background: rgba(255, 255, 255, 0.06);
 }
 
+.console-panel select option {
+  background: var(--surface);
+  color: var(--text);
+}
+
 .console-send-btn {
   background: var(--text);
   color: var(--bg);
